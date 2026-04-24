@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Skillers (Xirfadlayasha)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563EB;
+            --primary-dark: #1D4ED8;
+            --primary-light: #DBEAFE;
+            --text-primary: #1E293B;
+            --text-secondary: #64748B;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%); color: var(--text-primary); line-height: 1.6; }
+        
+        /* Navbar */
+        .navbar { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.08); z-index: 1000; padding: 16px 0; }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 8px; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo i { font-size: 1.75rem; }
+        .logo-tagline { font-size: 0.75rem; font-weight: 400; color: var(--text-secondary); }
+        .nav-links { display: flex; gap: 32px; list-style: none; }
+        .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+
+        /* Hero Section */
+        .page-hero { padding: 160px 0 60px; background: linear-gradient(135deg, var(--primary) 0%, #0F172A 100%); text-align: center; }
+        .page-hero h1 { font-size: 3rem; font-weight: 700; color: white; margin-bottom: 12px; }
+        .page-hero p { font-size: 1.25rem; color: rgba(255, 255, 255, 0.9); }
+
+        /* Main Content */
+        .about-section { padding: 60px 0; }
+        .about-container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+        /* Intro Card */
+        .intro-card { background: white; border-radius: 16px; padding: 40px; margin-bottom: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .intro-card h2 { font-size: 2rem; font-weight: 600; margin-bottom: 16px; color: var(--primary); }
+        .intro-card p { font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8; }
+
+        /* Profile Section */
+        .profile-card { background: white; border-radius: 16px; padding: 40px; margin-bottom: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); display: flex; gap: 32px; align-items: flex-start; }
+        .profile-icon { width: 120px; height: 120px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .profile-icon i { font-size: 3.5rem; color: white; }
+        .profile-info { flex: 1; }
+        .profile-info h3 { font-size: 1.75rem; font-weight: 600; margin-bottom: 8px; }
+        .profile-info .title { font-size: 1.1rem; color: var(--primary); font-weight: 500; margin-bottom: 16px; }
+        .profile-info p { font-size: 1rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 12px; }
+        .profile-info p:last-child { margin-bottom: 0; }
+
+        /* Info Grid */
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        .info-card { background: white; border-radius: 16px; padding: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .info-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+        .info-card h3 i { color: var(--primary); }
+        .info-card ul { list-style: none; }
+        .info-card li { padding: 12px 0; border-bottom: 1px solid #E2E8F0; color: var(--text-secondary); display: flex; align-items: center; gap: 12px; }
+        .info-card li:last-child { border-bottom: none; }
+        .info-card li i { color: #10B981; }
+
+        /* Education Card Special */
+        .edu-card { background: white; border-radius: 16px; padding: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-bottom: 24px; }
+        .edu-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+        .edu-card h3 i { color: var(--primary); }
+        .edu-item { display: flex; align-items: flex-start; gap: 16px; padding: 16px; background: #F8FAFC; border-radius: 12px; margin-bottom: 12px; }
+        .edu-item:last-child { margin-bottom: 0; }
+        .edu-icon { width: 48px; height: 48px; background: var(--primary-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .edu-icon i { font-size: 1.25rem; color: var(--primary); }
+        .edu-details h4 { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+        .edu-details p { font-size: 0.9rem; color: var(--text-secondary); }
+
+        /* CTA Section */
+        .cta-section { background: linear-gradient(135deg, var(--primary) 0%, #0F172A 100%); border-radius: 16px; padding: 40px; text-align: center; margin-top: 32px; }
+        .cta-section h3 { font-size: 1.75rem; font-weight: 600; color: white; margin-bottom: 12px; }
+        .cta-section p { color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+        .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .btn { padding: 14px 28px; border-radius: 8px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s ease; }
+        .btn-primary { background: white; color: var(--primary); }
+        .btn-primary:hover { background: var(--primary-light); }
+        .btn-secondary { border: 2px solid white; color: white; }
+        .btn-secondary:hover { background: rgba(255,255,255,0.1); }
+
+        /* Footer */
+        .footer { background: #0F172A; color: white; padding: 60px 0 24px; }
+        .footer-grid { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; }
+        .footer-col h4 { font-size: 1rem; margin-bottom: 20px; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 12px; color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+        .footer-col li i { margin-right: 8px; color: var(--primary); }
+        .footer-bottom { text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.5); font-size: 0.875rem; }
+
+        /* Responsive */
+        @media (max-width: 1024px) { .profile-card, .info-grid, .footer-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) { 
+            .page-hero h1 { font-size: 2rem; } 
+            .intro-card, .profile-card, .info-card, .edu-card, .cta-section { padding: 24px; }
+            .profile-card { flex-direction: column; text-align: center; }
+            .profile-icon { margin: 0 auto; }
+            .cta-buttons { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Skillers</span>
+                <span class="logo-tagline">Xirfadlayasha</span>
+            </a>
+<ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#courses">Courses</a></li>
+                <li><a href="about-me.html" class="active">About Me</a></li>
+                <li><a href="about-company.html">About Website</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="about-container">
+            <h1>About Skillers</h1>
+            <p>Learn more about our graphic design training</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-container">
+            <!-- Introduction -->
+            <div class="intro-card">
+                <h2>Welcome to Skillers (Xirfadlayasha)</h2>
+                <p>Skillers is a professional graphic design training center based in Deyniile, Odweyne, Somalia. We specialize in teaching Adobe Photoshop and Illustrator to help youth and professionals develop practical design skills.</p>
+                <p style="margin-top: 16px;">Our goal is simple: to make graphic design education accessible to everyone in Somalia. Whether you're a complete beginner or want to improve your existing skills, we're here to help you succeed.</p>
+            </div>
+
+            <!-- Profile -->
+            <div class="profile-card">
+                <div class="profile-icon"><i class="fas fa-user"></i></div>
+                <div class="profile-info">
+                    <h3>Qamar Creative</h3>
+                    <p class="title">Founder & Instructor</p>
+                    <p>Hi! I'm Qamar Creative, the founder and instructor at Skillers. I'm passionate about teaching graphic design and helping students achieve their creative goals.</p>
+                    <p>I created Skillers to fill a gap in graphic design education in Somalia. Many young people want to learn design skills but don't have access to proper training. That's why I started offering courses in Photoshop and Illustrator.</p>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="edu-card">
+                <h3><i class="fas fa-graduation-cap"></i> My Education</h3>
+                <div class="edu-item">
+                    <div class="edu-icon"><i class="fas fa-university"></i></div>
+                    <div class="edu-details">
+                        <h4>BSc in Computer Science & IT</h4>
+                        <p>Jazeera University, Somalia</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What We Teach -->
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-book"></i> What We Teach</h3>
+                    <ul>
+                        <li><i class="fas fa-palette"></i> <strong>Graphic Design</strong> - Photoshop, Illustrator</li>
+                        <li><i class="fas fa-code"></i> <strong>Web Development</strong> - HTML, CSS, JavaScript</li>
+                        <li><i class="fas fa-laptop-code"></i> <strong>Programming</strong> - Python, C++</li>
+                        <li><i class="fas fa-language"></i> <strong>English</strong> - Speaking, Writing</li>
+                        <li><i class="fas fa-robot"></i> <strong>AI & Tech</strong> - AI Tools, ML</li>
+                    </ul>
+                </div>
+                <div class="info-card" style="background: linear-gradient(135deg, #EF4444, #DC2626); color: white;">
+                    <h3 style="color: white;"><i class="fas fa-gift"></i> Special Offer!</h3>
+                    <p style="margin: 16px 0;">We're offering <strong>FREE Graphic Design Course</strong> for the first <strong>20 students</strong> who enroll!</p>
+                    <p style="font-size: 0.9rem; opacity: 0.9;">Limited time opportunity. Sign up now!</p>
+                    <a href="contact.html" style="display:inline-block;margin-top:20px;padding:12px 24px;background:white;color:#EF4444;border-radius:8px;font-weight:600;text-decoration:none;">
+                        Enroll Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="cta-section">
+                <h3>Ready to Start Learning?</h3>
+                <p>Join our graphic design courses and start your creative journey today!</p>
+                <div class="cta-buttons">
+                    <a href="index.html#courses" class="btn btn-primary">
+                        <i class="fas fa-book"></i> View Courses
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Skillers</h4>
+                <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Professional graphic design training by Qamar.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html" style="color:white;text-decoration:none;">Home</a></li>
+                    <li><a href="index.html#courses" style="color:white;text-decoration:none;">Courses</a></li>
+                    <li><a href="about.html" style="color:white;text-decoration:none;">About</a></li>
+                    <li><a href="contact.html" style="color:white;text-decoration:none;">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Courses</h4>
+                <ul>
+                    <li>Graphic Design Basics (Free)</li>
+                    <li>Professional Design ($79)</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fab fa-whatsapp"></i> +252 619 566 761</li>
+                    <li><i class="fas fa-envelope"></i> qamarclaahi161@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Deyniile, Odweyne</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Skillers (Xirfadlayasha). All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

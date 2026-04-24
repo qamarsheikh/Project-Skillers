@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Skillers (Xirfadlayasha)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero { padding: 160px 0 80px; background: linear-gradient(135deg, #2563EB 0%, #0F172A 100%); text-align: center; }
+        .page-hero h1 { font-size: 3rem; font-weight: 700; color: white; margin-bottom: 16px; }
+        .page-hero p { font-size: 1.25rem; color: rgba(255, 255, 255, 0.9); max-width: 600px; margin: 0 auto; }
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: #25D366;
+            color: white;
+            padding: 18px 36px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1.125rem;
+            text-decoration: none;
+            transition: 0.3s ease;
+            margin-top: 24px;
+        }
+        .whatsapp-btn:hover { background: #128C7E; transform: translateY(-2px); }
+        .contact-content { padding: 80px 0; background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(5px); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+        .contact-info h2 { font-size: 2.25rem; font-weight: 600; margin-bottom: 24px; }
+        .contact-info > p { font-size: 1rem; color: #64748B; line-height: 1.8; margin-bottom: 32px; }
+        .contact-details { display: flex; flex-direction: column; gap: 20px; }
+        .contact-item { display: flex; align-items: center; gap: 16px; background: white; padding: 16px 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .contact-icon { width: 50px; height: 50px; background: #DBEAFE; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; color: #2563EB; }
+        .contact-item-text h4 { font-size: 0.875rem; font-weight: 500; color: #64748B; margin-bottom: 4px; }
+        .contact-item-text p { font-size: 1rem; font-weight: 600; color: #1E293B; }
+        .contact-form-wrapper { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .contact-form-wrapper h3 { font-size: 1.5rem; font-weight: 600; margin-bottom: 24px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-size: 0.875rem; font-weight: 500; color: #1E293B; margin-bottom: 8px; }
+        .form-group input, .form-group textarea { width: 100%; padding: 14px 16px; border: 2px solid #E2E8F0; border-radius: 8px; font-size: 1rem; font-family: inherit; transition: 0.3s ease; background: #F8FAFC; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: #2563EB; background: white; }
+        .form-group textarea { resize: vertical; min-height: 120px; }
+        .contact-form .btn { width: 100%; justify-content: center; background: #2563EB; color: white; }
+        .contact-form .btn:hover { background: #1D4ED8; }
+        @media (max-width: 1024px) { .contact-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) { .page-hero h1 { font-size: 2rem; } .contact-form-wrapper { padding: 24px; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Skillers</span>
+                <small class="logo-tagline">Xirfadlayasha</small>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+            <div class="nav-menu">
+<ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#courses">Courses</a></li>
+                    <li><a href="about-me.html">About Me</a></li>
+                    <li><a href="about-company.html">About Website</a></li>
+                    <li><a href="#contact" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch for graphic design course enrollment</p>
+        </div>
+    </section>
+
+    <section class="contact-content" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions about our graphic design courses? Contact us directly on WhatsApp or send us a message below.</p>
+                    
+                    <a href="https://wa.me/252619566761" target="_blank" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        Chat on WhatsApp: +252 619 566 761
+                    </a>
+
+                    <div class="contact-details" style="margin-top: 32px;">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-user"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Instructor</h4>
+                                <p>Qamar Abdulllahi Adam</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="contact-item-text">
+                                <h4>WhatsApp</h4>
+                                <p>+252 619 566 761</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Email</h4>
+                                <p>qamarclaahi161@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-tiktok"></i></div>
+                            <div class="contact-item-text">
+                                <h4>TikTok</h4>
+                                <p>@QamarCreative</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-item-text">
+                                <h4>Location</h4>
+                                <p>Deyniile, Odweyne</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>Send a Message</h3>
+                    <form class="contact-form" id="waForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">WhatsApp Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+252 61XXXXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="course">Select Course</label>
+                            <input type="text" id="course" name="course" placeholder="Which course are you interested in?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Any questions?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i>
+                            Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Skillers</span>
+                    </a>
+                    <p>Professional graphic design courses by Qamar.</p>
+                    <div class="social-links">
+                        <a href="https://tiktok.com/@QamarCreative" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/252619566761" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#courses">Courses</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="index.html#courses">Graphic Design Basics (Free)</a></li>
+                        <li><a href="index.html#courses">Professional Design ($79)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> +252 619 566 761</li>
+                        <li><i class="fas fa-envelope"></i> qamarclaahi161@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Deyniile, Odweyne</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Skillers (Xirfadlayasha). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('waForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const course = document.getElementById('course').value;
+            const message = document.getElementById('message').value;
+            
+            const waMessage = `Hi, I'm ${name}. Phone: ${phone}. Interested in: ${course}. Message: ${message}`;
+            const encodedMessage = encodeURIComponent(waMessage);
+            window.open(`https://wa.me/252619566761?text=${encodedMessage}`, '_blank');
+        });
+    </script>
+</body>
+</html>

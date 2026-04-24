@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Website - Skillers (Xirfadlayasha)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563EB;
+            --primary-dark: #1D4ED8;
+            --primary-light: #DBEAFE;
+            --text-primary: #1E293B;
+            --text-secondary: #64748B;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%); color: var(--text-primary); line-height: 1.6; }
+        
+        .navbar { position: fixed; top: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.08); z-index: 1000; padding: 16px 0; }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 8px; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .logo i { font-size: 1.75rem; }
+        .logo-tagline { font-size: 0.75rem; font-weight: 400; color: var(--text-secondary); }
+        .nav-links { display: flex; gap: 32px; list-style: none; }
+        .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+
+        .page-hero { padding: 160px 0 60px; background: linear-gradient(135deg, var(--primary) 0%, #0F172A 100%); text-align: center; }
+        .page-hero h1 { font-size: 3rem; font-weight: 700; color: white; margin-bottom: 12px; }
+        .page-hero p { font-size: 1.25rem; color: rgba(255, 255, 255, 0.9); }
+
+        .about-section { padding: 60px 0; }
+        .about-container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+        .intro-card { background: white; border-radius: 16px; padding: 40px; margin-bottom: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .intro-card h2 { font-size: 2rem; font-weight: 600; margin-bottom: 16px; color: var(--primary); }
+        .intro-card p { font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8; }
+
+        .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 32px; }
+        .feature-card { background: white; border-radius: 16px; padding: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .feature-icon { width: 60px; height: 60px; background: var(--primary-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+        .feature-icon i { font-size: 1.5rem; color: var(--primary); }
+        .feature-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 12px; }
+        .feature-card p { font-size: 1rem; color: var(--text-secondary); }
+
+        .tech-section { background: white; border-radius: 16px; padding: 40px; margin-bottom: 32px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .tech-section h2 { font-size: 1.75rem; font-weight: 600; margin-bottom: 24px; }
+        .tech-list { display: flex; flex-wrap: wrap; gap: 12px; }
+        .tech-tag { background: var(--primary-light); color: var(--primary); padding: 8px 16px; border-radius: 20px; font-size: 0.9rem; font-weight: 500; }
+
+        .contact-box { background: linear-gradient(135deg, var(--primary) 0%, #0F172A 100%); border-radius: 16px; padding: 40px; text-align: center; }
+        .contact-box h3 { font-size: 1.75rem; font-weight: 600; color: white; margin-bottom: 12px; }
+        .contact-box p { color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+        .btn { padding: 14px 28px; border-radius: 8px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s ease; }
+        .btn-primary { background: white; color: var(--primary); }
+        .btn-primary:hover { background: var(--primary-light); }
+
+        .footer { background: #0F172A; color: white; padding: 60px 0 24px; }
+        .footer-grid { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; }
+        .footer-col h4 { font-size: 1rem; margin-bottom: 20px; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 12px; color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+        .footer-col li i { margin-right: 8px; color: var(--primary); }
+        .footer-bottom { text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.5); font-size: 0.875rem; }
+
+        @media (max-width: 1024px) { .features-grid, .footer-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) { .page-hero h1 { font-size: 2rem; } .intro-card, .feature-card, .tech-section, .contact-box { padding: 24px; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Skillers</span>
+                <span class="logo-tagline">Xirfadlayasha</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#courses">Courses</a></li>
+                <li><a href="about-me.html">About Me</a></li>
+                <li><a href="about-company.html" class="active">About Website</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="about-container">
+            <h1>About Website</h1>
+            <p> Learn about Skillers platform</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-container">
+            <!-- Introduction -->
+            <div class="intro-card">
+                <h2>What is Skillers?</h2>
+                <p>Skillers (Xirfadlayasha) is a professional online learning platform for graphic design. We provide comprehensive courses in Adobe Photoshop and Illustrator, designed to help students in Somalia and beyond develop practical design skills.</p>
+                <p style="margin-top: 16px;">Our mission is to make graphic design education accessible, affordable, and practical for everyone. Whether you're a beginner or looking to advance your career, Skillers has the right course for you.</p>
+            </div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Professional Courses</h3>
+                    <p>Learn from structured courses covering Photoshop and Illustrator from basics to advanced levels.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Online Learning</h3>
+                    <p>Access courses anytime, anywhere. Learn at your own pace from home.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certificates</h3>
+                    <p>Complete courses and earn certificates to boost your portfolio.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Direct Support</h3>
+                    <p>Get help directly through WhatsApp. We're here to answer your questions.</p>
+                </div>
+            </div>
+
+            <!-- Technologies Used -->
+            <div class="tech-section">
+                <h2><i class="fas fa-code"></i> Website Technologies</h2>
+                <div class="tech-list">
+                    <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                    <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                    <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                    <span class="tech-tag"><i class="fab fa-font-awesome"></i> Font Awesome</span>
+                    <span class="tech-tag"><i class="fab fa-google"></i> Google Fonts</span>
+                </div>
+            </div>
+
+            <!-- Contact CTA -->
+            <div class="contact-box">
+                <h3>Ready to Learn Graphic Design?</h3>
+                <p>Join our courses and start your creative journey today!</p>
+                <a href="index.html#courses" class="btn btn-primary">
+                    <i class="fas fa-book"></i> View Courses
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Skillers</h4>
+                <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Professional graphic design training.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html" style="color:white;text-decoration:none;">Home</a></li>
+                    <li><a href="index.html#courses" style="color:white;text-decoration:none;">Courses</a></li>
+                    <li><a href="about-me.html" style="color:white;text-decoration:none;">About Me</a></li>
+                    <li><a href="about-company.html" style="color:white;text-decoration:none;">About Website</a></li>
+                    <li><a href="contact.html" style="color:white;text-decoration:none;">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Courses</h4>
+                <ul>
+                    <li>Graphic Design Basics (Free)</li>
+                    <li>Professional Design ($79)</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fab fa-whatsapp"></i> +252 619 566 761</li>
+                    <li><i class="fas fa-envelope"></i> qamarclaahi161@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Deyniile, Odweyne</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Skillers (Xirfadlayasha). All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
